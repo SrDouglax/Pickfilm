@@ -1,6 +1,14 @@
 {
-  "name": "filmeeter",
+  "name": "pickfilm",
   "version": "0.1.0",
+  "description": "Draw a random movie by genre, with trailer, cast and where to stream it.",
+  "license": "MIT",
+  "author": "SrDouglax",
+  "homepage": "https://pickfilm.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SrDouglax/Pickfilm.git"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",
